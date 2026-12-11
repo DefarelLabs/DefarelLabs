@@ -1,186 +1,242 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6E8,50:203A43,100:00A6E8&height=220&section=header&text=Halo%2C%20saya%20Defarel%20Permana%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&fontAlignY=34&desc=IT%20Infrastructure%20%E2%80%A2%20NOC%20%E2%80%A2%20Full-Stack%20Web%20Dev&descAlignY=53&descSize=18" width="100%"/>
+</div>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6E8,50:203a43,100:00A6E8&height=200&section=header&text=Hey,%20I'm%20Defarel%20Permana%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=IT%20Infrastructure%20Enthusiast%20•%20Lifelong%20Learner&descAlignY=58&descSize=16"/>
-
-  <img src="https://komarev.com/ghpvc/?username=DefarelLabs&color=2c5364&style=flat-square&label=Profile+Views" alt="Profile views"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open%20to-Collaborate-2c5364?style=flat-square"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-IT%20Infrastructure-0f2027?style=flat-square"/>
-
+<div align="center">
+  <a href="https://github.com/DefarelLabs">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=00A6E8&center=true&vCenter=true&width=640&lines=NOC+%26+IT+Infrastructure;MikroTik+%E2%80%A2+Cisco+%E2%80%A2+Kubernetes;Node.js+%E2%80%A2+Laravel+%E2%80%A2+PostgreSQL;Selalu+belajar+hal+baru+%F0%9F%93%9A"/>
+  </a>
 </div>
 
 <br/>
 
-## 🧑‍💻 About Me
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=DefarelLabs&color=00A6E8&style=flat-square&label=Kunjungan+Profil"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20untuk-Kolaborasi-203A43?style=flat-square"/>
+</div>
 
-```yaml
-Name          : Defarel Permana
-Location      : Indonesia 🇮🇩
-Education     : S1 Sistem Informasi — Universitas Terbuka (ongoing)
-Current Role  : Administration
-Prev Exp      : Production Assembly Staff @ Zyrex
-Goal          : IT Infrastructure Engineer
-```
+<br/>
 
-> <details><summary style="cursor:pointer" ><b>🇬🇧 English Version</b> (Click to expand)</summary><br>Hello, my name is Defarel. I am currently pursuing a Bachelor's degree in Information Systems at Universitas Terbuka. I work as an Admin daily, but I have a deep dedication and interest in the world of information technology.<br><br>My current main focus is delving into advanced computer network infrastructure, specifically in Routing and Switching using Cisco and MikroTik devices. This networking competence has also been validated through my official MikroTik certification. Additionally, I am actively exploring and building skills in Front-End Web Development using HTML, CSS, and JavaScript.<br><br>I also have a strong technical foundation in hardware. I am experienced and hold an LSP/BNSP competency certification for PC and laptop assembly, troubleshooting, and operating system optimization. I am always enthusiastic about learning new technologies and applying my skills to solve various technical challenges.</details><details><summary style="cursor:pointer"><b>🇮🇩 Versi Indonesia</b> (Klik untuk membuka)</summary><br>Halo, nama saya Defarel. Saat ini saya sedang menempuh studi S1 program Sistem Informasi di Universitas Terbuka. Sehari-hari saya bekerja sebagai Admin, namun saya memiliki dedikasi dan ketertarikan yang sangat besar di dunia teknologi informasi.<br><br>Fokus utama saya saat ini adalah mendalami infrastruktur jaringan komputer tingkat lanjut, khususnya pada keahlian Routing dan Switching menggunakan perangkat Cisco dan MikroTik. Kompetensi di bidang jaringan ini juga telah saya validasi melalui sertifikasi resmi MikroTik yang saya miliki. Di samping itu, saya juga sedang aktif mengeksplorasi dan membangun keterampilan di bidang Front-End Web Development menggunakan HTML, CSS, dan JavaScript.<br><br>Saya juga memiliki fondasi teknis yang kuat di bidang perangkat keras. Saya berpengalaman dan memiliki sertifikasi kompetensi LSP/BNSP untuk praktik perakitan, pemecahan masalah (troubleshooting), serta optimasi sistem operasi pada PC dan laptop. Saya selalu antusias untuk terus belajar teknologi baru dan mengaplikasikan keahlian saya untuk menyelesaikan berbagai tantangan teknis.</details>
+<div align="center">
+  <img src="https://img.shields.io/badge/MikroTik-MTCNA-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BNSP-KKNI%20Level%20II%20TKJ-2c5364?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Kubernetes-LFS158-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Red%20Hat-RH124-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tangerang-Indonesia%20%F0%9F%87%AE%F0%9F%87%A9-203A43?style=for-the-badge"/>
+</div>
 
 ---
 
+## 👨‍💻 Tentang Saya
 
+- 🔭 Fokus utama: **infrastruktur IT & operasional NOC** — memantau, mengelola, dan mengamankan jaringan
+- 🌐 Networking: **MikroTik (RouterOS & CHR)** dan **Cisco Packet Tracer** — VLAN, firewall & IP filtering, LAN/WAN & fiber optik
+- 💻 Membangun aplikasi web modern: **Node.js, PostgreSQL, Laravel, Tailwind CSS**
+- 🛠️ Fondasi kuat di **hardware**: perakitan PC/laptop & All-in-One skala besar, diagnosa, upgrade (RAM/SSD/Wi-Fi), optimasi OS (AtlasOS)
+- 🎓 S1 **Sistem Informasi** — Universitas Terbuka • SMK **TKJ** — Trimulia Jakarta
+- 📈 Di luar teknologi: trading saham dengan analisis teknikal & maraton anime
 
-## 🛠️ Skills & Tech Stack
+<details>
+<summary><b>🇬🇧 English version</b> (click to expand)</summary>
+<br>
+Information Systems undergraduate focused on IT infrastructure, network & systems administration, and full-stack web development. Officially certified as MikroTik MTCNA, BNSP KKNI Level II (TKJ), Introduction to Kubernetes (LFS158) by The Linux Foundation, and Red Hat System Administration I (RH124). Hands-on experience in NOC operations, IT support, large-scale hardware assembly & maintenance, and operational data administration. Skilled at building modern web apps with Node.js, PostgreSQL, Laravel, and Tailwind CSS — with strong analytical and troubleshooting abilities to support system and infrastructure reliability.
+</details>
+
+---
+
+## 💼 Pengalaman
+
+| Peran | Tempat | Periode |
+| --- | --- | --- |
+| **Administrator** | AK Group | Mei 2026 – Okt 2026 |
+| **NOC & IT Support** (Magang) | PT Dhecyber Flow Indonesia | Jan–Mar & Agu–Okt 2024 |
+| **Staf Perakitan Produksi** | PT Zyrexindo Mandiri Buana Tbk | Agu 2025 – Jan 2026 |
+
+> 🖥️ **Dhecyber** — konfigurasi router MikroTik, firewall & IP filtering, pemeliharaan LAN & fiber optik, dukungan Level 1 & backup. **Zyrex** — QC & perakitan komputer/laptop skala besar, upgrade komponen, instalasi OS. **AK Group** — administrasi harian, rekonsiliasi data POS (majoo), dukungan teknis kantor.
+
+---
+
+## 🚀 Proyek Unggulan
+
+### 🎟️ Platform Registrasi Event — Gemini Academy × ITS <sub>`Nov 2026`</sub>
+`Node.js` `PostgreSQL` `HTML5` `CSS3` `JavaScript`
+
+- Sistem pendaftaran peserta berbasis web untuk kolaborasi Gemini Academy × komunitas Informasi Teknologi Sharing (ITS)
+- Migrasi basis data **Firebase → PostgreSQL** dengan backend Node.js demi integritas data & performa kueri
+- Kartu peserta digital otomatis dengan **QR Code**, manajemen data pemateri, ekspor laporan **PDF**
+
+### 🧺 Website & Kalkulator Estimasi Harga — Permana Laundry <sub>`Nov 2026`</sub>
+`Tailwind CSS` `Alpine.js` `Laravel` — 🔗 [permanalaundry.co-id.id](https://permanalaundry.co-id.id)
+
+- Landing page resmi + kalkulator estimasi harga multi-layanan untuk usaha laundry berbasis di Tangerang
+- UI responsif dengan **Tailwind CSS** & perhitungan tarif real-time via **Alpine.js**, backend **Laravel**
+
+---
+
+## 📦 Repo Andalan
+
+<div align="center">
+  <a href="https://github.com/DefarelLabs/absensi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DefarelLabs&repo=absensi&theme=tokyonight&hide_border=true" width="32%"/>
+  </a>
+  <a href="https://github.com/DefarelLabs/kasir-laundry">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DefarelLabs&repo=kasir-laundry&theme=tokyonight&hide_border=true" width="32%"/>
+  </a>
+  <a href="https://github.com/DefarelLabs/landing-page-laundry">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DefarelLabs&repo=landing-page-laundry&theme=tokyonight&hide_border=true" width="32%"/>
+  </a>
+</div>
+
+---
+
+## 🧰 Skills & Tech Stack
 
 <table>
-  <tr>
-    <td valign="top" width="33%">
+<tr>
+<td valign="top" width="25%">
+
+**🌐 Networking & Security**
+
+MikroTik (RouterOS & CHR)<br>
+Cisco Packet Tracer<br>
+LAN/WAN & Fiber Optic<br>
+VLAN • Access Point Setup<br>
+Firewall & IP Filtering<br>
+RJ-45 Crimping<br>
+Web Recon & Attack Surface Mapping
+
+</td>
+<td valign="top" width="25%">
+
+**☁️ System, Cloud & OS**
+
+Linux & Windows Admin<br>
+Red Hat Enterprise Linux (RH124)<br>
+Kubernetes Fundamentals<br>
+DHCP • DNS • FTP<br>
+VirtualBox Virtualization<br>
+System Optimization (AtlasOS)
+
+</td>
+<td valign="top" width="25%">
 
 **🖥️ Hardware & IT Support**
-- Upgrade & troubleshooting komponen laptop
-- Optimasi OS dengan custom build
-- Pemeliharaan sistem & periferal
 
-    </td>
-    <td valign="top" width="33%">
+Perakitan PC/Laptop & AIO<br>
+Diagnosa & Pemeliharaan<br>
+Upgrade RAM/SSD/Wi-Fi<br>
+Thermal Paste Application<br>
+Level 1 Troubleshooting
 
-**🌐 Networking**
-- Cisco & MikroTik configuration
-- VLAN setup & management
-- Simulasi jaringan via VirtualBox
-- Topologi & subnetting
+</td>
+<td valign="top" width="25%">
 
-    </td>
-    <td valign="top" width="33%">
+**💻 Web Dev & Database**
 
-**💻 Web Dev** *(in progress)*
-- HTML5 — struktur & semantik
-- CSS3 — Flexbox & animasi
-- JavaScript — DOM & logika dasar
+Node.js • PHP • Laravel<br>
+HTML5 • CSS3 • Tailwind<br>
+JavaScript • Alpine.js<br>
+PostgreSQL • MySQL • Firebase<br>
+Git & GitHub
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
-### 🧰 Tools & Technologies
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git&perline=3" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://img.shields.io">
-    <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://img.shields.io">
-    <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://img.shields.io">
-    <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://img.shields.io">
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  </a>
-</p>
-
----
-
-## 🏅 Certifications
-
 <div align="center">
-
-| 🎓 Sertifikasi | 🏛️ Lembaga | 📌 Status |
-|---|---|---|
-| Sertifikasi Kompetensi Profesi | LSP / SKK / BNSP | ✅ [Certified](https://drive.google.com/file/d/1WON84g8U0d0mKET7bO70jFU5PJKBGlT9/view?usp=drive_link) |
-| Sertifikasi Kompetensi Internasional | MikroTik MTCNA | ✅ [Certified](https://mikrotik.com/training/certificates/c444846c101deedba884) |
-| SMK Trimulia — Teknik Komputer & Jaringan | Kemendikbud | ✅ Graduate |
-| S1 Sistem Informasi | Universitas Terbuka | 🔄 In Progress |
-
-</div>
-
-> 💡 *Sertifikasi BNSP merupakan pengakuan kompetensi kerja nasional yang dikeluarkan oleh Badan Nasional Sertifikasi Profesi Republik Indonesia.*
-
----
-
-## 🎯 Current Goals
-
-```
-🔲  Mendalami infrastruktur jaringan tingkat lanjut, terutama pada teknologi Cisco dan MikroTik.
-🔲  Membangun home lab jaringan pribadi
-🔲  Menyelesaikan S1 Sistem Informasi @ Universitas Terbuka
-🔲  Membangun portofolio front-end web development
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=DefarelLabs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DefarelLabs&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165"/>
-
-</div>
-
-<div align="center">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DefarelLabs&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
-### 📅 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DefarelLabs&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</div>
-
----
-
-## ⚡ Beyond the Screen
-
-<table>
-  <tr>
-    <td>🎌 Saya suka menonton <strong>Anime</strong> secara maraton di waktu luang saya!</td>
-    <td>📈 Trading saham aktif dengan <strong>analisis teknikal</strong></td>
-  </tr>
-  <tr>
-    <td>🔧 Hobi utak-atik hardware & konfigurasi jaringan</td>
-    <td>📚 Kuliah sambil kerja — work-life-learn balance</td>
-  </tr>
-</table>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-  <a href="mailto:defarel06@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/defarel-permana-281aa4363?trk=contact-info">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/DefarelLabs">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/defarel_permana">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
- 
-</p>
-   
-
-
+  <img src="https://skillicons.dev/icons?i=nodejs,js,html,css,tailwind,php,laravel,postgres,mysql,firebase,git,github,linux,kubernetes&perline=7"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6E8,50:203a43,100:00A6E8&height=120&section=footer&fontSize=16&fontColor=ffffff&text=Infrastructure%20yang%20solid%20adalah%20pondasi%20dari%20semua%20hal%20digital.&fontAlignY=65&descSize=12"/>
+  <img src="https://img.shields.io/badge/MikroTik-RouterOS%20%26%20CHR-293239?style=flat-square&logo=mikrotik&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Alpine.js-8BC027?style=flat-square"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-VLOOKUP%20%7C%20SUMIF-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/POS-majoo-00A6E8?style=flat-square"/>
+</div>
+
+---
+
+## 📚 Sedang Dipelajari
+
+*Bar = penilaian mandiri, bukan metrik resmi* 🙂
+
+| Topik | Progres | Catatan |
+| --- | --- | --- |
+| 🟥 Linux & Red Hat | `▰▰▰▰▱▱▱▱▱▱` | RH124 (Ver. 10) ✅ — memperdalam administrasi RHEL |
+| ☸️ Kubernetes & Cloud | `▰▰▰▱▱▱▱▱▱▱` | LFS158 ✅ — menuju praktik deployment nyata |
+| 🛡️ Security & Web Recon | `▰▰▱▱▱▱▱▱▱▱` | Web Recon 101 ✅ — memperdalam attack surface mapping |
+| 💻 Full-Stack Web | `▰▰▰▰▱▱▱▱▱▱` | Node.js & Laravel — 2 proyek live ✅ |
+
+---
+
+## 🏅 Lisensi & Sertifikasi
+
+| 🎓 Sertifikasi | 🏛️ Penerbit | 📌 Kredensial | Status |
+| --- | --- | --- | --- |
+| MikroTik Certified Network Associate (MTCNA) | MikroTik | `2503NA4846` • berlaku s.d. Mar 2028 | ✅ [Lihat](https://mikrotik.com/training/certificates/c444846c101deedba884) |
+| BNSP KKNI Level II — Teknik Komputer & Jaringan | BNSP | `42219 3513 2 0001724 2025` • s.d. Jul 2028 | ✅ [Lihat](https://drive.google.com/file/d/1WON84g8U0d0mKET7bO70jFU5PJKBGlT9/view?usp=drive_link) |
+| Introduction to Kubernetes (LFS158) | The Linux Foundation | `LF-aiqo9982mo` • Okt 2026 | ✅ Verified |
+| Web Recon 101: How to Map the Attack Surface | Linuxhackingid | `LHI-WBN-DVH9XFKQ7JTA` • Nov 2026 | ✅ Verified |
+| Red Hat System Administration I (RH124 — RHA) Ver. 10 | Red Hat | `e86f5f4c-7c7c-45e8-838a-89d2ba79420e` • Des 2026 | ✅ Verified |
+| Gemini Academy for Higher Education | Paideia Educational Solutions | `GGLM26120414` • Des 2026 | ✅ Verified |
+| S1 Sistem Informasi | Universitas Terbuka | Mei 2026 – sekarang | 🔄 In Progress |
+
+---
+
+## 📊 Statistik GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DefarelLabs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DefarelLabs&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=DefarelLabs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DefarelLabs&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DefarelLabs&layout=compact&theme=default&hide_border=true&langs_count=6"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DefarelLabs&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top Languages"/>
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DefarelLabs&theme=tokyonight&hide_border=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DefarelLabs&theme=default&hide_border=true"/>
+    <img src="https://streak-stats.demolab.com?user=DefarelLabs&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+  </picture>
+</div>
+
+---
+
+## 🎯 Fokus Saat Ini
+
+- [ ] Membangun **home lab** jaringan pribadi (MikroTik & Cisco)
+- [ ] Mendalami **cloud & DevOps** — lanjutan Kubernetes
+- [ ] Memperluas portofolio **full-stack web** (Node.js / Laravel)
+- [ ] Menyelesaikan S1 Sistem Informasi @ Universitas Terbuka
+
+---
+
+## 📬 Hubungi Saya
+
+<div align="center">
+  <a href="mailto:defarel06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/defarelpermana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://github.com/DefarelLabs"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://www.instagram.com/defarel_permana"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6E8,50:203A43,100:00A6E8&height=120&section=footer&text=Infrastruktur%20yang%20solid%20adalah%20pondasi%20semua%20hal%20digital%20%F0%9F%9A%80&fontSize=16&fontColor=ffffff&fontAlignY=65"/>
 </div>
